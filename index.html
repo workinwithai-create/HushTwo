@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>HushTwo — two-bar hush desk</title>
+  <meta name="description" content="Two live-instrument bars of air so the last chorus can slam." />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+<main>
+  <p class="eyebrow">WorkinWithAI · live chairs</p>
+  <h1>HushTwo</h1>
+  <p class="lead">Two-bar hush desk. Last choruses slam because nothing hushes first. Session players write two live bars of air — hats off, one chair, bass pedal, stop space — so the final chorus can hit. Live piano, upright, nylon, kit, trumpet, violin. Not a lift. Not a tag. Not four bars of space.</p>
+  <p class="status" id="status">Seating chairs…</p>
+  <div id="tap-audio" style="display:none; padding:12px; background:#16221c; border-radius:8px; margin:12px 0;">Tap to start audio (iOS silent switch mutes Web Audio)</div>
+  <p class="eyebrow">Groove</p>
+  <div class="row" id="grooves"></div>
+  <p class="eyebrow">Hush</p>
+  <div class="row" id="recipes"></div>
+  <label>BPM <input type="number" id="bpm" min="60" max="180" value="98" style="width:60px"></label>
+  <label>Key <select id="key"><option>A minor</option><option>C major</option><option>E major</option><option>D minor</option></select></label>
+  <p class="eyebrow">Form · body 1–8 · hush 9–10 · last chorus 11–12</p>
+  <div class="bars" id="bars"></div>
+  <h2>Punch list</h2>
+  <pre id="punch"></pre>
+  <button id="export-wav">Export WAV</button>
+  <button id="export-mid">Export MIDI</button>
+</main>
+<div class="dock">
+  <button id="playA">A · Body loop</button>
+  <button id="playB">B · Full form</button>
+  <button id="play8">8 · Hush + chorus</button>
+  <button class="ghost" id="stop">Stop</button>
+  <button class="ghost" id="copy">Copy punch</button>
+</div>
+<script type="module" src="./app.js"></script>
+</body>
+</html>
